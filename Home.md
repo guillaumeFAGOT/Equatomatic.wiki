@@ -1,0 +1,1 @@
+# Petit commentaire pour spécifier que le nom du package est Equatiomatic. 
